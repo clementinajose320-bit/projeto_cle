@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulário Simples</title>
+    <link rel="stylesheet" href="../css/estilo.css">
+</head>
+<body>
+    <h1>Formulário de Cadastro</h1>
+    <form action="/submit" method="post">
+        <!-- Campo de texto para nome -->
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" name="nome" required><br><br>
+
+        <!-- Campo de email -->
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <!-- Campo de senha -->
+        <label for="senha">Senha:</label>
+        <input type="password" id="senha" name="senha" required><br><br>
+
+        <!-- Radio buttons para gênero -->
+        <label>Gênero:</label>
+        <input type="radio" id="masculino" name="genero" value="masculino">
+        <label for="masculino">Masculino</label>
+        <input type="radio" id="feminino" name="genero" value="feminino">
+        <label for="feminino">Feminino</label><br><br>
+
+
+        <!-- Checkbox para concordância -->
+        <input type="checkbox" id="termos" name="termos" value="aceito" required>
+        <label for="termos">Aceito os termos e condições</label><br><br>
+
+        <!-- Botão de envio -->
+        <button type="submit">Enviar</button>
+    </form>
+</body>
+</html>
+ 
